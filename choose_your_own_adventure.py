@@ -29,7 +29,7 @@ elif answer =="right":
      elif answer =="cross":
           answer = input("you cross the bridge and met a stranger do you want to talk to him ?(yes/no)").lower()
           if answer =="yes":
-              print("you talk to the tsranger and he gives you gold you win the game ")
+              print("you talk to the sranger and he gives you gold you win the game ")
           elif answer == "no":
                 print("you ignore the stranger and he gets sad and now you loose")
 
